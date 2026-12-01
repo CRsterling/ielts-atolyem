@@ -1,0 +1,1 @@
+﻿Uygulamadaki Yedeği indir düğmesiyle aldığın JSON dosyalarını buraya koy. Codex yalnızca paylaştığın dosyaları inceleyebilir.

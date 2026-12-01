@@ -1,0 +1,15 @@
+**/node_modules/
+**/dist/
+**/.sites-runtime/
+**/.wrangler/
+**/.env*
+**/.dev.vars*
+**/*.sqlite*
+**/*.pem
+**/__pycache__/
+/kayitlar/*
+!/kayitlar/ACIKLAMA.txt
+/kaynaklar/*
+!/kaynaklar/ACIKLAMA.txt
+.DS_Store
+Thumbs.db

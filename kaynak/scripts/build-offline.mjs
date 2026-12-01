@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+const read=p=>fs.readFile(p,'utf8');
+let app=await read('public/app.mjs');
+app=app.replace(/^import[^\n]+\n/,'').replace("today<START?'Yarın başlıyoruz.'", "today<START&&state.date===START?'Yarın başlıyoruz.'");
+app=app.replaceAll('Kayıtlar güncel','Bu tarayıcıya kaydedildi');
+app=app.replaceAll('Site kayıtlarını bu sohbette birlikte inceleyebiliriz.','Gelişim raporunu bu sohbete göndererek birlikte inceleyebiliriz.');
+const offline=await read('scripts/offline-store.js');
+const learning=(await read('lib/learning.mjs')).replace(/^export /gm,'').replaceAll('veya benden kayıtları okumamı iste.','veya JSON yedeğini paylaş.');
+const script=learning+'\n'+offline+'\n'+app;
+const banner=`<section class="offline-info"><strong>Bu cihazda çalışan sürüm</strong><p>Kayıtların bu tarayıcıda tutulur; başka cihazlara ve sohbetine otomatik aktarılmaz. Tarayıcı verilerini silmeden veya dosyayı taşımadan önce yedek indir. Gelişimim → Koç raporu ile birlikte takip edebiliriz.</p><button id="local-export" class="btn small">Yedeği indir</button> <label class="btn small" for="local-import">Yedeği geri yükle</label><input id="local-import" type="file" accept=".json,application/json" hidden><span id="backup-status" role="status"></span></section>`;
+const html=`<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IELTS Atölyem — cihaz sürümü</title><style>${await read('public/style.css')} .offline-info{padding:16px 24px;background:#edf5d9;color:#182b39;border-bottom:1px solid #ccd9a8}.offline-info p{margin:6px 0 10px;font-size:13px;max-width:1000px}.offline-info .btn{display:inline-flex}.offline-info span{display:block;font-size:13px;margin-top:8px}</style></head><body>${banner}<div id="app"></div><div id="toast" role="status" aria-live="polite"></div><script type="module">${script.replaceAll('</script','<\\/script')}</script></body></html>`;
+await fs.writeFile('../IELTS-Atolyem.html',html);console.log('Offline HTML built.');

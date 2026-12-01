@@ -1,0 +1,25 @@
+﻿IELTS ATÖLYEM — ARKADAŞ PAKETİ
+
+1. ZIP dosyasını tamamen çıkart. Dosyayı ZIP'in içinden çalıştırma.
+2. IELTS-Atolyem.html dosyasını Chrome veya Edge ile aç. Kullanmak için kurulum gerekmez.
+3. Kendi Codex'inle kişiselleştirmek için CODEX_KURULUM_VE_TAKIP.txt dosyasını oku.
+4. Sana ayrıca gönderilmiş kitapları kaynaklar klasörüne koyabilirsin. PDF'ler bu ZIP'in içinde değildir.
+
+Bu paketteki örnek plan: 1–31 Aralık 2026, 1 Ocak 2027 Academic IELTS,
+her bölümde en az 7, günlük 150 dakika; son gün 60 dakika hafif tekrar.
+Bunlar senin tarihin ve seviyen olarak kabul edilmemeli. Codex ile kendine göre değiştir.
+
+İçerik: günlük görevler ve detayları, Writing kayıtları, bölüm denemeleri,
+kelime/collocation deposu, boşluk doldurma oyunu ve JSON yedekleme.
+İlk tekrar ertesi gün; doğru ve ipuçsuz cevaplarla aralar 3, 7, 14, 21 gün.
+Yanlış veya ipuçlu cevapta tekrar ertesi güne döner. Serbest pratik takvimi değiştirmez.
+
+Kayıtlar yalnızca kullandığın tarayıcıda tutulur. Aynı HTML dosyasını aynı
+konumdan, aynı tarayıcı profiliyle aç. Gizli sekme kullanma.
+Üstteki “Yedeği indir” düğmesini düzenli kullan. Tarayıcı verilerini silmeden,
+dosyayı taşımadan veya başka cihaza geçmeden önce yedek al.
+Yeni cihazda “Yedeği geri yükle” ile JSON'u seç. Bu işlem mevcut kayıtları değiştirir.
+
+Codex'e otomatik veri akışı yoktur. Koç raporunu sohbete yapıştır veya
+JSON yedeğini kayitlar klasörüne koyup Codex'ten o dosyayı okumasını iste.
+Bu paket başka birinin kişisel çalışma kayıtlarını, oturumunu veya özel site kimliğini içermez.

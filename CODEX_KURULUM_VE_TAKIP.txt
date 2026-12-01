@@ -1,0 +1,93 @@
+﻿KENDİ CODEX'İNDE KURULUM VE BİRLİKTE TAKİP
+
+A — KLASÖRÜ HAZIRLA
+
+1. ZIP'i kalıcı bir klasöre çıkart. Örnek: Belgeler/IELTS-Atolyem.
+2. Uygulamayı bir kez IELTS-Atolyem.html dosyasından aç.
+3. Sana ayrıca gönderilen dört PDF'i kaynaklar klasörüne yerleştir:
+   - Mindset for IELTS Level 2
+   - English Grammar in Use, Fifth Edition
+   - 4000 Essential English Words 3, Second Edition
+   - Vocabulary for IELTS
+4. Codex'te bu IELTS-Atolyem klasörünü çalışma klasörü olarak seç ve yeni sohbet aç.
+   Klasör seçemediğin bir arayüzde ZIP'i sohbete ekle ve dosyalarla çalışmasını iste.
+   O durumda Codex senin bilgisayarındaki dosyayı kendiliğinden güncelleyemez;
+   hazırladığı yeni dosyayı indirip kullanman gerekir.
+5. Aşağıdaki metni kendi bilgilerinle doldurup sohbete yapıştır.
+   Bilmediğin alanlara “birlikte belirleyelim” yazabilirsin.
+
+B — İLK SOHBETE KOPYALANACAK METİN
+
+----- BURADAN KOPYALA -----
+Bu klasördeki IELTS çalışma ve takip uygulamasını benim için devralmanı istiyorum.
+Önce BASLA.txt, kaynak/README.md ve ilgili kaynak kodunu incele.
+
+Benim adım: [adın]
+Sınav türüm: [Academic / General Training]
+Sınav tarihim: [gün/ay/yıl veya henüz belli değil]
+İlk çalışma günüm: [gün/ay/yıl]
+Günlük sürdürebileceğim süre: [dakika]
+Hedefim: [overall ve gerekiyorsa her bölüm için ayrı hedef]
+Son bilinen Listening / Reading sonuçlarım: [sonuçlar veya bilmiyorum]
+Writing ve Speaking durumum: [kısa açıklama]
+Kitaplarda kaldığım yerler: [her kitap için ünite/sayfa veya başlamadım]
+
+Paketteki isim, tarih, hedef ve program bana ait bir şablon olarak kabul edilmeli;
+önce yukarıdaki bilgilerime göre uyarlansın. Eksik kritik bilgileri tek seferde sor.
+Kaynaklar klasöründeki PDF'leri gerçekten incele; erişemediğin kitabı okumuş gibi davranma.
+Mindset ana kaynak, Grammar in Use hata odaklı gramer, 4000 Essential ana kelime
+kaynağı olsun. Vocabulary for IELTS'i ihtiyaç duyulan konularda destek olarak kullan.
+Atlas kelime pratiği ve Engnovate bölüm denemelerini isteğime göre programa dahil et.
+Ek kitap önerme; başlangıç için tam seviye ölçüm denemesi zorunlu tutma.
+
+Program basit günlük görünüm + açılabilir ayrıntılarla kalsın. Bölüm denemelerine
+hata analizi ve Writing yeniden yazma zamanı ayır. Programdaki dakikalar günlük
+bütçeyle tutarlı olsun; tarih değişince bütün günleri, haftaları ve son tekrar
+günlerini kontrol et. Şablondaki sabit son hafta tarihlerini de gerektiğinde değiştir.
+
+Kelime deposunda kelime, Türkçe anlam, collocation ve bağlam cümleleri tutalım.
+Tekrarlar doğrudan kelime çevirisi yerine boşluk doldurma biçiminde kalsın.
+Yeni özellik eklerken mevcut kayıtları silme; önce yedek aldır. LocalStorage
+anahtarını ve kullandığım HTML dosyasının konumunu sebepsiz değiştirme.
+
+Kaynak kod değişikliklerinden sonra kaynak klasöründe
+node scripts/build-offline.mjs çalıştırarak ana klasördeki IELTS-Atolyem.html
+dosyasını güncelle. Sadece kaynak kodunu değiştirip HTML'i eski bırakma.
+Mümkünse gerekli testleri çalıştır, yaptığın değişikliği kısa Türkçe anlat.
+Bilgisayarıma özgü yolları varsayma; mevcut ortamı kontrol et.
+
+Gelişim takibi için sana verdiğim JSON yedeklerini veya Koç raporlarını oku.
+Tarayıcımdaki kayıtları otomatik gördüğünü varsayma. Son kayıt tarihini belirt;
+eksik verileri uydurma. Planlanan süreyle gerçekten çalışılan süreyi ayır.
+İlk çözüm ve tekrar denemelerini ayrı değerlendir. Writing için metin üzerinden
+somut düzeltmeler ver; band tahminini resmî puan gibi sunma.
+
+Şimdilik yerel dosyayla çalışalım. Çevrimiçi site istersem ayrı bir yeni proje
+oluştur; başka kullanıcının site kimliğini veya hesabını kullanma.
+----- KOPYALANACAK METİN BİTTİ -----
+
+C — GÜNLÜK / HAFTALIK TAKİP
+
+1. Görevlerini işaretle; gerçek süre ve notu ayrıca kaydet.
+2. Kelimelerini ve bölüm denemesi sonuçlarını gir. Writing metnini kaydet.
+3. Üstte “Yedeği indir”e bas; JSON dosyasını kayitlar klasörüne koy.
+   Tarayıcı dosyayı genellikle İndirilenler'e kaydeder; gerekiyorsa elle taşı.
+4. Codex'e şu mesajı yaz:
+
+“kayitlar klasöründeki en güncel IELTS JSON yedeğini oku. Dosyanın tarihini belirt.
+Son haftanın gerçekleşen çalışma süresini, yeni bölüm denemelerini, Writing
+hatalarını ve kelime tekrarlarını değerlendir. En önemli üç sonraki adımı ver.
+Gerekiyorsa kalan günleri bütçeyi aşmadan düzenle; geçmiş kayıtları koru.”
+
+Dosya paylaşmak istemezsen Gelişimim → Koç raporunu kopyalayıp sohbete yapıştır.
+JSON daha ayrıntılıdır; rapor özet içerir. Uygulama ve Codex arasında otomatik
+eşitleme ya da sürekli izleme bu pakette kurulu değildir.
+
+D — SORUN ÇÖZME
+
+- Değişiklik görünmüyorsa doğru HTML dosyasını açtığını kontrol et ve Ctrl+R yap.
+- Codex kaynak kodunu güncellediği hâlde HTML değişmediyse yeniden oluşturmasını iste.
+- Kayıtlar görünmüyorsa aynı tarayıcı/profil/dosya konumunu kullan; yedeği geri yükle.
+- HTML'i açmak için Node gerekmez. Koddan yeniden üretme ve test için Node.js 24+
+  veya Codex ortamındaki uyumlu çalışma zamanı gerekir; npm install gerekmiyor.
+- Çevrimiçi paylaşım ve cihazlar arası eşitleme ayrı kurulum gerektirir.
