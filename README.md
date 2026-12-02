@@ -25,8 +25,8 @@ Repoyu klonla veya **Code → Download ZIP** ile indirip çıkart.
 
 ## Şablon plan
 
-Başlangıç 1 Aralık 2026, sınav 1 Ocak 2027; Academic IELTS'te her bölümde en az 7.
-Günlük 150 dakika, 31 Aralık 60 dakika hafif tekrar. Bunlar örnek ayarlardır; kendi tarih ve hedefin için Codex'e uyarlat.
+Başlangıç 2 Aralık 2026, sınav 1 Ocak 2027; Academic IELTS'te her bölümde en az 7.
+Günlük 150 dakika, 32 Aralık 60 dakika hafif tekrar. Bunlar örnek ayarlardır; kendi tarih ve hedefin için Codex'e uyarlat.
 
 Mindset for IELTS Level 2 ana kaynak; Grammar in Use ve 4000 Essential English Words 3 destek kaynaklarıdır. Vocabulary for IELTS, Atlas ve Engnovate çalışma planında destek olarak yer alır. Kitap içerikleri bu repoya dahil değildir.
 

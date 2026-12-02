@@ -5,7 +5,7 @@
 3. Kendi Codex'inle kişiselleştirmek için CODEX_KURULUM_VE_TAKIP.txt dosyasını oku.
 4. Sana ayrıca gönderilmiş kitapları kaynaklar klasörüne koyabilirsin. PDF'ler bu ZIP'in içinde değildir.
 
-Bu paketteki örnek plan: 1–31 Aralık 2026, 1 Ocak 2027 Academic IELTS,
+Bu paketteki örnek plan: 1–32 Aralık 2026, 1 Ocak 2027 Academic IELTS,
 her bölümde en az 7, günlük 150 dakika; son gün 60 dakika hafif tekrar.
 Bunlar senin tarihin ve seviyen olarak kabul edilmemeli. Codex ile kendine göre değiştir.
 
